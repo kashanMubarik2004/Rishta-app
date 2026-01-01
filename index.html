@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rista App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Left Sidebar -->
+        <aside class="sidebar">
+            <div class="profile-section">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Profile Picture">
+                <h3>Ahmed, 27</h3>
+                <p>Karachi</p>
+            </div>
+
+             <div class="sidebar-search">
+                <input type="text" id="searchInput" placeholder="Search Profiles">
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <ul class="sidebar-menu">
+                <li><span>💬</span> Messages <span class="badge">3</span></li>
+                <li><span>📥</span> Inbox <span class="badge">5</span></li>
+                <li><span>👀</span> Profile Views <span class="badge">2</span></li>
+                <li><span>⚙️</span> Settings</li>
+            </ul>
+        </aside>
+
+        <!-- Right Content -->
+        <main class="main-content">
+           <section class="hero">
+    <!-- Typing heading -->
+    <h1 id="typingHeading"></h1>
+    
+    <p>Create your profile and connect with people easily.</p>
+    <button onclick="alert('Signup feature coming soon!')">Get Started</button>
+</section>
+
+
+            <section class="profiles">
+                <h2>Latest Profiles</h2>
+                <div class="card-container" >
+                    <div class="card">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Ayesha">
+                        <h3>Ayesha, 22</h3>
+                        <p>Student from Lahore</p>
+                        <button>View Profile</button>
+                    </div>
+                    <div class="card">
+                        <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Ali">
+                        <h3>Ali, 25</h3>
+                        <p>Engineer from Karachi</p>
+                        <button>View Profile</button>
+                    </div>
+                    <div class="card">
+                        <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="Sara">
+                        <h3>Sara, 23</h3>
+                        <p>Teacher from Islamabad</p>
+                        <button>View Profile</button>
+                    </div>
+                    <div class="card">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Ahmed">
+                        <h3>Ahmed, 27</h3>
+                        <p>Doctor from Peshawar</p>
+                        <button>View Profile</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <h1>خود بھی ڈھونڈو اور ہمارے لیے بھی ڈھونڈو۔</h1>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
